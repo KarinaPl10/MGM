@@ -128,7 +128,7 @@ class ProjectState:
 
 
 def run_streamlit_app(state: ProjectState):
-    st.set_option('deprecation.showfileUploaderEncoding', False)
+    #st.set_option('deprecation.showfileUploaderEncoding', False)
     st.set_page_config(page_title="Gestor Inteligente de Proyecto", layout="wide")
 
     if "ps_state" not in st.session_state:
